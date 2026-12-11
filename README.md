@@ -1,5 +1,8 @@
 ### Hi there, I'm Jan 👋
 
+Software engineer and CS master's student in Rostock. Python, embedded, applied AI. Still waiting for the tests to pass.
+
+
 ---
 
  ### 📫 Let's Connect!
